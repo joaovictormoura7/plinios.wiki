@@ -1,3 +1,4 @@
+```mermaid
 graph TD;
     A[Aluno] --> |Consultar Cardápio| A1[Ver Refeições]
     A --> |Consultar Cardápio| A2[Ver Preços]
@@ -24,4 +25,3 @@ graph TD;
     
     A9 --> P6
     P5 --> A8
-
