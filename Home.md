@@ -1,4 +1,3 @@
-```mermaid
 graph TD;
     A[Aluno] --> |Consultar Cardápio| A1[Ver Refeições]
     A --> |Consultar Cardápio| A2[Ver Preços]
@@ -17,7 +16,7 @@ graph TD;
     P --> |Gerenciar Cardápio| P2[Atualizar Preços/Disponibilidade]
     
     P --> |Consultar Pedidos| P3[Ver Pedidos Pendentes]
-    P --> |Consultar Pedidos| P4[Alterar Status para "Pronto"]
+    P --> |Consultar Pedidos| P4[Alterar Status para Pronto]
     P --> |Consultar Pedidos| P5[Enviar Notificação para Aluno]
     
     P --> |Entregar Pedido| P6[Confirmar Retirada via QR Code]
