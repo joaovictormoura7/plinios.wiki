@@ -1,4 +1,5 @@
 graph TD;
+
     A[Aluno] --> |Consultar Cardápio| A1[Ver Refeições]
     A --> |Consultar Cardápio| A2[Ver Preços]
     A --> |Consultar Cardápio| A3[Consultar Disponibilidade]
